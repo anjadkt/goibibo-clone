@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goibibo</title>
+    <link rel="icon" href="image/goibibo.png" />
+    <link rel="stylesheet" href="goibibo.css" />
+    <link rel="stylesheet" href="main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="goibibo-logo">
+          <h1><span>go</span>ibibo</h1>
+        </div>
+        <div class="flight">
+          <img src="icons/flight.png" alt="flight" />
+          <div>Flights</div>
+        </div>
+        <div>
+          <img src="icons/hotels.png" alt="hotels" />
+          <div>Hotels</div>
+        </div>
+        <div>
+          <img src="icons/train.png" alt="Trains" />
+          <div>Trains</div>
+        </div>
+        <div>
+          <img src="icons/car.png" alt="Cabs" />
+          <div>Cabs</div>
+        </div>
+        <div>
+          <img src="icons/bus.png" alt="buses" />
+          <div>Bus</div>
+        </div>
+        <div>
+          <img src="icons/holidays.png" alt="buses" />
+          <div>Holidays</div>
+        </div>
+        <div>
+          <img src="icons/forex.png" alt="forex" />
+          <div>Forex</div>
+        </div>
+        <div>
+          <img src="icons/insurance.png" alt="insutance" />
+          <div>Insurance</div>
+        </div>
+      </nav>
+
+      <div class="login-sign-container">
+        <div class="manage-div">
+          <img src="icons/bag.png" alt="" />
+          <div><span>Manage Booking</span><br />My Trips</div>
+        </div>
+        <div class="login-sigup-btn">
+          <img src="icons/user-icon.png" alt="login/signup" />
+          <div>Login / Signup</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="heading">Domestic and International Flights</div>
+
+      <div class="main-container">
+        <div class="trip-type">
+          <div id="oneway">
+            <input id="oneway" name="radio" checked type="radio" />
+            <label for="oneway">One-way</label>
+          </div>
+          <div>
+            <input id="roundtrip" name="radio" type="radio" />
+            <label for="roundtrip">Round-trip</label>
+          </div>
+          <div>
+            <input id="multicity" name="radio" type="radio" />
+            <label for="multicity">Multi-city</label>
+          </div>
+        </div>
+
+        <div class="details-container">
+          <div class="from">
+            <input type="text" placeholder="Enter city or airport" />
+            <div class="from-txt">From</div>
+            <div class="arrow-icon">
+              <img src="icons/swaparrow.png" alt="from-to" />
+            </div>
+          </div>
+
+          <div class="to">
+            <input type="text" placeholder="Enter city or airport" />
+            <div class="to-txt">To</div>
+          </div>
+
+          <div class="departure">
+            <div class="departure-txt">Departure</div>
+            <div class="date js-date">18 Jul'25<br /><span>Friday</span></div>
+            <img src="icons/downarrow.png" />
+          </div>
+
+          <div class="Return">
+            <div class="return-txt">Return</div>
+            <span>Click to add a return flight for better discounts</span>
+          </div>
+
+          <div class="travel">
+            <div class="travel-txt">Travellers & Class</div>
+            <div class="person">1 Adult<br /><span>economy</span></div>
+            <img src="icons/downarrow.png" />
+          </div>
+        </div>
+
+        <div class="benifits-contaner">
+          <div id="more-benifit-container">
+            <div class="more-benifit-txt">MORE BENEFITS</div>
+            <div class="special-txt">Special Fares</div>
+          </div>
+          <div class="reservation">
+            <div class="checkbox"></div>
+            <img src="icons/student.png" alt="student reservation" />
+            <div>
+              Student<br />
+              <span>Extra Baggage</span>
+            </div>
+          </div>
+
+          <div class="reservation">
+            <div class="checkbox"></div>
+            <img
+              src="icons/senior citizen.png"
+              alt="senior citizen reservation"
+            />
+            <div>
+              Senior Citizen<br />
+              <span>Exclusive Discounts</span>
+            </div>
+          </div>
+
+          <div class="reservation">
+            <div class="checkbox"></div>
+            <img src="icons/soldier.png" alt="soldier reservation" />
+            <div>
+              Armed Forces<br />
+              <span>Exclusive Discounts</span>
+            </div>
+          </div>
+
+          <div class="reservation">
+            <div class="checkbox"></div>
+            <img src="icons/doctor.png" alt="doctor reservation" />
+            <div>
+              Doctors & Nurses<br />
+              <span>Exclusive Discounts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-flights">
+          <div>SEARCH FLIGHTS</div>
+        </div>
+      </div>
+
+      <!-- <div class="offers-container">
+        <div class="offers-txt">Offers For You</div>
+        <div class="option-container">
+          <div class="offer-option">
+            <div>All</div>
+            <div>Bank Offers</div>
+            <div>Flights</div>
+            <div>Hotels</div>
+            <div>Cabs</div>
+            <div>Bus</div>
+            <div>Trains</div>
+          </div>
+
+          <div class="view-all">
+            View All
+            <img src="icons/swaparrow.png" alt="arrow">
+          </div>
+        </div>
+
+        <div>
+
+        </div>
+      </div> -->
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

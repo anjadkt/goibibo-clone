@@ -1,0 +1,108 @@
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 60px;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+}
+
+nav,.login-sign-container{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+nav img{
+  height: 16px;
+  margin-bottom: 5px;
+}
+
+.flight{
+  color: rgb(34,116,224);
+  border-bottom: 4px solid rgb(34,116,224);
+}
+
+.login-sign-container{
+  font-family: Rubik, Arial, Helvetica, sans-serif;
+}
+
+.manage-div,.login-sigup-btn{
+  display: flex;
+  align-items: center;
+}
+
+.manage-div img{
+  margin-right: 10px;
+  height: 22px;
+}
+
+.manage-div div{
+  font-size: 14px;
+  font-weight: 550;
+}
+.manage-div div span{
+  font-size: 12px;
+  color: rgb(87, 87, 87);
+  font-weight: 400;
+}
+
+.login-sigup-btn img{
+  padding: 4px;
+  border-radius: 14px;
+  margin-right: 5px;
+  background-color: rgb(230,243,252);
+}
+
+.login-sigup-btn{
+  padding: 7px 40px 7px 8px ;
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(40,67,236);
+  border: 1px solid rgb(40,67,236);
+  border-radius: 8px;
+}
+nav{
+  width: 65%;
+  font-weight: bold;
+  color: rgb(122,122,122);
+}
+
+.goibibo-logo{
+  padding: 10px 0px 14px 50px  ;
+}
+
+.goibibo-logo h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: rgb(37,118,225);
+  font-family: Rubik , Arial, Helvetica, sans-serif;
+}
+
+nav>div{
+  text-align: center;
+  padding: 8px 0 5px 0;
+}
+
+
+.goibibo-logo h1 span{
+  color: rgb(255,106,52);
+}
+
+.login-sign-container{
+  width: 35%;
+}
+
+img{
+  height: 20px;
+}
+
